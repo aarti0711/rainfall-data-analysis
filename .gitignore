@@ -1,8 +1,44 @@
 
+# Python cache
 __pycache__/
-*.pyc
-.venv/
+*.py[cod]
+*$py.class
+
+# Virtual environment
 venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables
 .env
-.streamlit/secrets.toml
+.env.*
+
+# OS files
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Generated reports
+reports/*.csv
+
+# Generated charts
+output/*.png
+output/*.jpg
+
+# Python testing
+.pytest_cache/
+.coverage
